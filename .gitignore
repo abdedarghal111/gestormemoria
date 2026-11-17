@@ -1,0 +1,12 @@
+/bin
+/dist
+node_modules
+pnpm-lock.yaml
+/.tmp
+
+# Neutralinojs related files
+.storage
+*.log
+
+# build is the svelte output
+/build

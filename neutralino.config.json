@@ -1,0 +1,32 @@
+{
+  "applicationId": "es.abderra.gestormemoria",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "documentRoot": "/build/",
+  "url": "/",
+  "modes": {
+    "window": {
+      "title": "gestormemoria",
+      "width": 1280,
+      "height": 800,
+      "minWidth": 1024,
+      "minHeight": 600,
+      "icon": "/build/icons/appIcon.png",
+      "enableInspector": true,
+      "maximize": true
+    }
+  },
+  "cli": {
+    "binaryName": "gestormemoria",
+    "resourcesPath": "/build/",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
+    "frontendLibrary": {
+      "patchFile": "/src/index.html",
+      "devUrl": "http://localhost:5173",
+      "projectPath": "/",
+      "devCommand": "npx vite",
+      "buildCommand": "npx vite build"
+    }
+  }
+}
