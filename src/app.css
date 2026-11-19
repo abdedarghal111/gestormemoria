@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: system-ui, sans-serif;
+
+    --color-orange: rgb(246, 152, 30);
+    --color-orange-50: color-mix(in oklch, var(--color-orange) 8%, white);
+    --color-orange-100: color-mix(in oklch, var(--color-orange) 18%, white);
+    --color-orange-200: color-mix(in oklch, var(--color-orange) 35%, white);
+    --color-orange-300: color-mix(in oklch, var(--color-orange) 55%, white);
+    --color-orange-400: color-mix(in oklch, var(--color-orange) 78%, white);
+    --color-orange-500: var(--color-orange);
+    --color-orange-600: color-mix(in oklch, var(--color-orange) 85%, black);
+    --color-orange-700: color-mix(in oklch, var(--color-orange) 68%, black);
+    --color-orange-800: color-mix(in oklch, var(--color-orange) 52%, black);
+    --color-orange-900: color-mix(in oklch, var(--color-orange) 38%, black);
+    --color-orange-950: color-mix(in oklch, var(--color-orange) 24%, black);
+
+    --color-black: rgb(31, 31, 31);
+    --color-black-50: color-mix(in oklch, var(--color-black) 4%, white);
+    --color-black-100: color-mix(in oklch, var(--color-black) 10%, white);
+    --color-black-200: color-mix(in oklch, var(--color-black) 20%, white);
+    --color-black-300: color-mix(in oklch, var(--color-black) 33%, white);
+    --color-black-400: color-mix(in oklch, var(--color-black) 48%, white);
+    --color-black-500: color-mix(in oklch, var(--color-black) 62%, white);
+    --color-black-600: color-mix(in oklch, var(--color-black) 75%, white);
+    --color-black-700: color-mix(in oklch, var(--color-black) 86%, white);
+    --color-black-800: color-mix(in oklch, var(--color-black) 94%, white);
+    --color-black-900: var(--color-black);
+    --color-black-950: color-mix(in oklch, var(--color-black) 60%, black);
+}
+
+@utility textTittle {
+    @apply m-4 p-4 text-xl text-center font-bold bg-orange rounded-md;
+}
+
+@utility verticalSeparator {
+    @apply h-1.25 bg-black-200/50 mx-4 rounded-md;
+}
