@@ -28,6 +28,12 @@
     --color-black-800: color-mix(in oklch, var(--color-black) 94%, white);
     --color-black-900: var(--color-black);
     --color-black-950: color-mix(in oklch, var(--color-black) 60%, black);
+
+    --animate-fill: fill 1s linear forwards;
+    @keyframes fill {
+        from { transform: scaleX(0); }
+        to   { transform: scaleX(1); }
+    }
 }
 
 @utility textTittle {
