@@ -4,6 +4,7 @@ export type QueueProcessType = {
     whenIn: number
     reqMem: number
     timeIn: number
+    animPlaying: boolean
 }
 
 export type VisualMemStatType = {
@@ -17,6 +18,7 @@ export type VisualMemStatType = {
 
 export type MemLogType = {
     screenshoot: number
+    t: number
     status: VisualMemStatType[]
 }
 
@@ -55,8 +57,14 @@ export function parseQueue(text: string): QueueProcessType[] {
             whenIn: whenIn,
             reqMem: reqMem,
             timeIn: timeIn,
+            animPlaying: false
         })
     }
 
     return outQueueProcess
+}
+
+// sleep function
+export function sleep(ms: number): Promise<void> {
+    return new Promise(resolve => setTimeout(resolve, ms))
 }
