@@ -14,17 +14,23 @@
     <div class="m-4 flex flex-col gap-4">
         {#each queue as el(el.id)}
             <div
-                class="border border-black-600 text-black-200 rounded-md p-2 grid grid-cols-2 grid-rows-2"
-                in:fly={{ x: 200, duration: 300 }}
+                class="border border-black-600 text-black-200 rounded-md p-2 grid grid-cols-[1fr_auto_auto_auto] gap-x-4 gap-y-2 items-center"
+                in:fly={{ x: -200, duration: 300 }}
                 out:fly={{ x: 200, duration: 300 }}
                 animate:flip={{ duration: 300 }}
             >
-                <span class="col-start-1 row-start-1 font-bold">{el.pName}</span>
-                <div class="col-start-1 row-start-2">
-                    <span>{el.reqMem}</span>
-                    <span>{el.whenIn}</span>
+                <span class="font-bold">{el.pName}</span>
+                <span class="text-black-400">t0 = {el.whenIn}</span>
+                <span class="text-black-400">t = {el.timeIn}</span>
+                <span class="text-orange">size = {el.reqMem} Bytes</span>
+
+                <div class="col-span-full h-1.5 bg-black-700 rounded-full overflow-hidden">
+                    <div
+                        class="h-full bg-orange origin-left animate-fill"
+                        style:animation-duration="{el.whenIn}s"
+                        style:animation-play-state={el.animPlaying ? "running" : "paused"}
+                    ></div>
                 </div>
-                <span class="col-start-2 row-span-2">{el.timeIn}</span>
             </div>
         {/each}
     </div>
