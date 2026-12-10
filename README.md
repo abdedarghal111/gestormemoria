@@ -3,6 +3,9 @@
 - [Casos límite](#casos-límite)
 - [Tecnologías](#tecnologías)
 - [Cómo ejecutar](#cómo-ejecutar)
+- [Galería](#galería)
+
+![Simulación de ejemplo con mejor hueco](.github/images/demo.gif)
 
 Este repositorio es un trabajo universitario de segundo año. Consiste en un simulador de gestión de memoria llamado **gestormemoria**. La práctica pide:
 
@@ -53,3 +56,21 @@ Para ejecutarlo con el archivo de ejemplo `testMemo.txt`:
 ```bash
 ./dist/gestormemoria/gestormemoria-linux_x64 testMemo.txt
 ```
+
+## Galería
+
+Pantalla de inicio con los procesos leídos del fichero y el menú para elegir el algoritmo:
+
+![Pantalla de inicio](.github/images/inicio.png)
+
+Inicio de la simulación, con la cola, el mapa de memoria y el historial:
+
+![Inicio de la simulación](.github/images/simulacion.png)
+
+Mismo instante con mejor hueco (izquierda) y peor hueco (derecha). Con peor hueco, F se queda esperando aunque haya memoria libre en total:
+
+![Mejor hueco y peor hueco](.github/images/mejor_vs_peor.png)
+
+Fin de la simulación:
+
+![Fin de la simulación](.github/images/fin.png)
