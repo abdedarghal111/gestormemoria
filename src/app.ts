@@ -23,7 +23,7 @@ export type VisualMemStatType = {
 }
 
 export type MemLogType = {
-    screenshoot: number
+    screenshot: number
     t: number
     status: VisualMemStatType[]
 }

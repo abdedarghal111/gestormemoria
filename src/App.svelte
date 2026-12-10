@@ -20,11 +20,11 @@
         {id: 0, pName: "", whenIn: -1, whenOut: -1, memUsage: TOTAL_MEM, isOccupied: false}
     ])
 
-    let screenshootCount = 0
+    let screenshotCount = 0
 
     let historicalMemList = $state<MemLogType[]>([
         {
-            screenshoot: screenshootCount++,
+            screenshot: screenshotCount++,
             t: 0,
             status:[
                 {id: 1, pName: "", whenIn: -1, whenOut: -1, memUsage: TOTAL_MEM, isOccupied: false}
@@ -76,7 +76,7 @@
             }
 
             // log memory state
-            historicalMemList.push({ screenshoot: screenshootCount++, t: t, status: $state.snapshot(currentMemList) })
+            historicalMemList.push({ screenshot: screenshotCount++, t: t, status: $state.snapshot(currentMemList) })
         }
 
         // save result and show summary

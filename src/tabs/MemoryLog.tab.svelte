@@ -12,7 +12,7 @@
     <div class="verticalSeparator"></div>  
     
     <div class="m-4 min-h-0 overflow-y-auto scrollbar-none flex flex-col">
-        {#each [...memHistory].reverse() as el(el.screenshoot)}
+        {#each [...memHistory].reverse() as el(el.screenshot)}
             <div
                 class="pt-1.5 pb-2 border-b border-black-700 text-white"
                 in:fly={{ x: 200, duration: 300 }}
@@ -20,7 +20,7 @@
                 animate:flip={{ duration: 300 }}
             >
                 <div class="flex items-baseline gap-2 mb-1">
-                    <span class="font-medium text-sm">#{el.screenshoot}</span>
+                    <span class="font-medium text-sm">#{el.screenshot}</span>
                     <span class="text-xs text-black-400">t = {el.t}</span>
                 </div>
 
