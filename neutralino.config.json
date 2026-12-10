@@ -12,7 +12,7 @@
       "minWidth": 1024,
       "minHeight": 600,
       "icon": "/build/icons/appIcon.png",
-      "enableInspector": true,
+      "enableInspector": false,
       "maximize": true
     }
   },
